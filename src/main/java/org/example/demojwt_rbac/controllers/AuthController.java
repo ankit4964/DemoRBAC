@@ -38,4 +38,9 @@ public class AuthController {
                     .body(new ApiResponse(false, e.getMessage()));
         }
     }
+
+    @GetMapping("/test")
+    public String test() {
+        return "Working fine!";
+    }
 }
